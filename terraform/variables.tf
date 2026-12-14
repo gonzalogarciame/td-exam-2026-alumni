@@ -5,7 +5,6 @@ variable "gcp-project" {
 
 variable "gcp-network" {
   description = "GCP network"
-  default     = "default"
 }
 
 variable "gcp-region" {
